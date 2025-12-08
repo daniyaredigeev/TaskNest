@@ -10,8 +10,8 @@ function Sidebar() {
     }}>
       <h2>Меню</h2>
       <ul style={{ listStyle: 'none', padding: 0 }}>
-        <li> Все задачи</li>
-        <li>Важное</li>
+        <li> Все книги</li>
+        <li>Понравившиеся</li>
         <li>Завершённые</li>
         <li>Настройки</li>
       </ul>

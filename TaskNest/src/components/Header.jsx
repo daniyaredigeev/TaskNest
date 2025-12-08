@@ -5,8 +5,8 @@ function Header() {
       backgroundColor: '#282c34',
       color: 'white'
     }}>
-      <h1>TaskNest</h1>
-      <p>Ваш центр управления задачами</p>
+      <h1>Книги</h1>
+      <p>Онлайн магазин покупки книг</p>
     </header>
   );
 }
