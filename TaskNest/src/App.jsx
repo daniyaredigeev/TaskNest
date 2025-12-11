@@ -2,6 +2,7 @@ import Cart from "./cart.jsx";
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
 import MainDashboard from "./components/MainDashboard";
+import MyComponent from "./MyComponent.jsx";
 
 function App() {
   const books = [
@@ -74,6 +75,7 @@ function App() {
           {books.map((book) => (
             <Cart key={book.id} book={book} />
           ))}
+          <MyComponent></MyComponent>
         </div>
       </div>
     </div>
