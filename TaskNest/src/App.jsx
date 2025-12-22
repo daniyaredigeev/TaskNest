@@ -4,6 +4,8 @@ import Header from "./components/Header";
 import MainDashboard from "./components/MainDashboard";
 import MyComponent from "./MyComponent.jsx";
 import { useState } from "react";
+import React from "react";
+import Button from "./button.jsx";
 
 function App() {
   const books = [
@@ -77,6 +79,7 @@ function App() {
             <Cart key={book.id} book={book} />
           ))}
           <MyComponent></MyComponent>
+          <Button></Button>
         </div>
       </div>
     </div>
