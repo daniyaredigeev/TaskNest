@@ -1,16 +1,84 @@
-# React + Vite
+# Library Dashboard (Demo Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Учебный демо-проект на React, разработанный в рамках задания
+«Подготовка демо-проекта».
 
-Currently, two official plugins are available:
+Проект демонстрирует работу с массивами объектов, компонентный подход
+и динамическое отображение данных в пользовательском интерфейсе.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Цель проекта
+Закрепить навыки:
+- работы с массивами объектов;
+- динамического рендеринга данных;
+- использования React-компонентов;
+- управления состоянием (useState);
+- базовой структуры фронтенд-проекта;
+- стилизации интерфейса.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📚 Описание проекта
+Приложение представляет собой библиотеку книг с возможностью:
+- добавления новых книг;
+- отметки книг как прочитанных;
+- разделения книг на «Непрочитанные» и «Прочитанные»;
+- выставления рейтинга прочитанным книгам;
+- фильтрации рейтинга по количеству звёзд.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Все данные хранятся в массивах объектов и отображаются динамически.
+
+---
+
+## 🧩 Структура данных
+### Книга (Book)
+Каждая книга содержит:
+- `id` — уникальный идентификатор;
+- `title` — название;
+- `description` — описание;
+- `year` — год издания;
+- `isRead` — статус прочтения.
+
+### Рейтинг (Rating)
+Рейтинг книги содержит:
+- `id` — уникальный идентификатор;
+- `book` — объект книги;
+- `value` — оценка от 1 до 5;
+- `descriptor` — текстовое описание.
+
+---
+
+## 🧱 Архитектура проекта
+- `MainDashboard` — главный компонент, хранит состояние;
+- `BookCard` — компонент карточки книги;
+- `Button` — кнопка добавления книги;
+- `AddRatingButton` — кнопка добавления рейтинга;
+- данные вынесены в отдельный файл.
+
+Используется компонентный подход и передача данных через props.
+
+---
+
+## 🎨 Стилизация
+- Tailwind CSS
+- CSS Modules
+- SCSS
+
+Интерфейс адаптивный и аккуратный.
+
+---
+
+## 🛠 Используемые технологии
+- React
+- Vite
+- JavaScript (ES6+)
+- Tailwind CSS
+- CSS Modules
+
+---
+
+## 🚀 Запуск проекта локально
+```bash
+npm install
+npm run dev

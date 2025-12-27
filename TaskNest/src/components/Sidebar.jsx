@@ -7,6 +7,7 @@ function Sidebar() {
       borderRight: '1px solid #ddd',
       height: '100vh',
       boxSizing: 'border-box'
+      
     }}>
       <h2>Меню</h2>
       <ul style={{ listStyle: 'none', padding: 0 }}>
